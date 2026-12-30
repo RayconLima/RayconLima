@@ -6,10 +6,11 @@
 
 <!-- ![visitor badge](https://visitor-badge.glitch.me/badge?page_id=RayconLima.visitor-badge) -->
 
-- 🔭 I am currently working for myself 
-- 🌱 I'm currently learning TALL Stack
-- 🤔 I’m looking for help with Livewire
-- 💬 Ask me about Laravel
+- 🔭 I am currently working for myself
+- 🌱 I'm currently learning event-driven architecture and AI-assisted development
+- 👯 I'm looking to collaborate on Laravel, Node.js and React projects
+- 💬 Ask me about Laravel, event-driven microservices (RabbitMQ, outbox, idempotent consumers) and AI-assisted development
+- ⚡ Fun fact: I coordinate the PHP Manaus community and went from laborer to Laravel developer
 - 😄 Pronouns: He / His
 <!-- - 👯 I'm looking to collaborate on my [Portifolio]([https://rayconlimabatista.com.br](https://rayconlimabatista.netlify.app/)) -->
 
