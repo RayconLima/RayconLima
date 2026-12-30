@@ -4,7 +4,9 @@
 </p>
 
 
-<!-- ![visitor badge](https://visitor-badge.glitch.me/badge?page_id=RayconLima.visitor-badge) -->
+![visitor badge](https://visitor-badge.glitch.me/badge?page_id=RayconLima.visitor-badge)
+
+**Full Stack Developer — PHP/Laravel · Node.js · React** · Manaus, Brasil
 
 - 🔭 I am currently working for myself
 - 🌱 I'm currently learning event-driven architecture and AI-assisted development
