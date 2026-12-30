@@ -4,7 +4,7 @@
 </p>
 
 
-![visitor badge](https://visitor-badge.glitch.me/badge?page_id=RayconLima.visitor-badge)
+[![Profile Views](https://komarev.com/ghpvc/?username=RayconLima&color=green&style=for-the-badge)](https://nice-readme.vercel.app/views-badge)
 
 **Full Stack Developer — PHP/Laravel · Node.js · React** · Manaus, Brasil
 
