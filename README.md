@@ -10,7 +10,7 @@
 
 - 🔭 I am currently working for myself
 - 🌱 I'm currently learning event-driven architecture and AI-assisted development
-- 👯 I'm looking to collaborate on Laravel, Node.js and Vue and React projects
+- 👯 I'm looking to collaborate on Laravel, Node.js, Vue and React projects
 - 💬 Ask me about Laravel, event-driven microservices (RabbitMQ, outbox, idempotent consumers) and AI-assisted development
 - ⚡ Fun fact: I coordinate the PHP Manaus community and went from laborer to Laravel developer
 - 😄 Pronouns: He / His
